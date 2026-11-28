@@ -1,0 +1,20 @@
+{
+  "name": "intelliswarm-plugins",
+  "interface": {
+    "displayName": "IntelliSwarm Plugins"
+  },
+  "plugins": [
+    {
+      "name": "intelliswarm-rfp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/intelliswarm-rfp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

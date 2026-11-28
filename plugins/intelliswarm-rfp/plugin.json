@@ -1,0 +1,39 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "intelliswarm-rfp",
+  "version": "1.0.0",
+  "description": "Review vendor questionnaires against the policy excerpts you provide. Get a draft for each buyer question, source quotations and follow-ups for missing evidence. Works in your conversation using a bundled skill.",
+  "author": {
+    "name": "IntelliSwarm",
+    "url": "https://intelliswarm.ai"
+  },
+  "homepage": "https://intelliswarm.ai/guides/security-questionnaire-response",
+  "repository": "https://github.com/intelliswarm-ai/intelliswarm-plugins",
+  "keywords": [
+    "rfp",
+    "security-questionnaire",
+    "proposal-review",
+    "evidence"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "IntelliSwarm RFP Review",
+        "shortDescription": "Check questionnaire evidence",
+        "longDescription": "Review vendor questionnaires against the policy excerpts you provide. Get a draft for each buyer question, source quotations and follow-ups for missing evidence. Works in your conversation using a bundled skill.",
+        "developerName": "IntelliSwarm",
+        "category": "Productivity",
+        "websiteURL": "https://intelliswarm.ai/guides/security-questionnaire-response",
+        "supportURL": "https://intelliswarm.ai/contact",
+        "privacyPolicyURL": "https://intelliswarm.ai/privacy",
+        "termsOfServiceURL": "https://intelliswarm.ai/terms",
+        "defaultPrompt": [
+          "Review my questionnaire against these policy excerpts.",
+          "Show me a fictional example of a partially supported answer."
+        ],
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      }
+    }
+  }
+}
